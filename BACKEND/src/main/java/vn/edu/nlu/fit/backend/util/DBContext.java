@@ -8,9 +8,9 @@ public class DBContext {
 
     private static final String SERVER_NAME = "localhost";
     private static final String DB_NAME = "inola";
-    private static final String PORT_NUMBER = "3306";
+    private static final String PORT_NUMBER = "3307";
     private static final String USERNAME = "root";
-    private static final String PASSWORD = "";
+    private static final String PASSWORD = "root";
 
     private static final String URL =
             "jdbc:mysql://" + SERVER_NAME + ":" + PORT_NUMBER + "/" + DB_NAME +
